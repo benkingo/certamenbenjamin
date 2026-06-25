@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  max-width: 500px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.encabezado h1 {
+  color: #6b3f1d;
+  margin-bottom: 8px;
+}
+
+.encabezado p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.input-box input {
+  width: 120px;
+  padding: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.tarjeta-cafe {
+  background-color: #fff7ed;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #f5d0a9;
+}
+
+.imagen-cafe {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.tarjeta-cafe h2 {
+  color: #7c2d12;
+  margin-bottom: 10px;
+}
+
+.tarjeta-cafe p {
+  margin: 8px 0;
+  font-size: 16px;
+}
